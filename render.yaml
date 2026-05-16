@@ -13,10 +13,10 @@ services:
       - key: PYTHON_VERSION
         value: "3.11"
       # Add your OAuth credentials here if using social login:
-      # - key: GOOGLE_CLIENT_ID
-      #   sync: false
-      # - key: GOOGLE_CLIENT_SECRET
-      #   sync: false
+      - key: GOOGLE_CLIENT_ID
+        value: 630943156183-ofaids0fag61lc1rumidck9rb45i7ium.apps.googleusercontent.com
+      - key: GOOGLE_CLIENT_SECRET
+        value: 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
       # - key: GITHUB_CLIENT_ID
       #   sync: false
       # - key: GITHUB_CLIENT_SECRET
